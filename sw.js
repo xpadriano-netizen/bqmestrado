@@ -1,6 +1,6 @@
 // Gerado pelo montar.js: guarda o aplicativo no aparelho para funcionar sem internet.
 // Os três apps moram no mesmo endereço (github.io), então cada um só apaga os caches com o SEU prefixo.
-const PREFIXO = "bqmestrado-", CACHE = "bqmestrado-41250b5d2c";
+const PREFIXO = "bqmestrado-", CACHE = "bqmestrado-fb0ff39cc1";
 const ARQUIVOS = ["./", "index.html", "katex/katex.min.js", "katex/katex.min.css", "katex/auto-render.min.js",
   "icones/icone-192.png", "icones/icone-512.png", "manifest.webmanifest"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS))));
